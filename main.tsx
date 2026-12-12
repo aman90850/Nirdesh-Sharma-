@@ -42,7 +42,7 @@ class AppErrorBoundary extends React.Component<
         <div className="min-h-screen flex items-center justify-center bg-[#F8FAFC] p-6">
           <div className="max-w-md w-full rounded-xl border border-slate-200 bg-white p-6 shadow-sm space-y-3">
             <h1 className="font-display text-lg font-bold text-slate-900">
-              Sigma Diagnostic and USG Center
+              SIGMA ULTRASOUND CENTRE
             </h1>
             <p className="text-sm text-slate-600">
               Something interrupted rendering: <span className="font-mono text-xs text-red-700">{this.state.message}</span>

@@ -224,7 +224,7 @@ export async function parseImportedDatabaseFile(file: File): Promise<ClinicDatab
   const text = await file.text();
   const parsed = JSON.parse(text) as ClinicDatabase;
   if (!parsed || typeof parsed !== 'object' || !Array.isArray(parsed.patients) || !Array.isArray(parsed.labTests)) {
-    throw new Error('Selected file is not a valid Sigma USG database sync file.');
+    throw new Error('Selected file is not a valid Sigma Ultrasound database sync file.');
   }
   return secureIncoming(parsed);
 }

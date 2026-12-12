@@ -376,7 +376,7 @@ export default function App() {
   if (!db) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-[#F2F4F0] text-sm text-slate-600">
-        Loading Sigma Diagnostic and USG Center...
+        Loading SIGMA ULTRASOUND CENTRE...
       </div>
     );
   }

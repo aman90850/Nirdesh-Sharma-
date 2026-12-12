@@ -1,11 +1,1 @@
-node_modules/
-build/
-dist/
-dev-dist/
-coverage/
-bun.lock
-public/assets/aistudio/
-.DS_Store
-*.log
-.env*
-!.env.example
+legacy-peer-deps=true

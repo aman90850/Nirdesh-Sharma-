@@ -49,7 +49,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
 
     onSaveSettings({
       ...settings,
-      centerName: centerName.trim() || 'Sigma Diagnostic and USG Center',
+      centerName: centerName.trim() || 'SIGMA ULTRASOUND CENTRE',
       tagline: tagline.trim(),
       address: address.trim(),
       phone: phone.trim(),

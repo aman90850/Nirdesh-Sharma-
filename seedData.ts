@@ -41,7 +41,7 @@ export function createSeedDatabase(): ClinicDatabase {
     expenses: [],
     employees: ensureDefaultUserAccount(employees) ?? employees,
     settings: {
-      centerName: 'Sigma Diagnostic and USG Center',
+      centerName: 'SIGMA ULTRASOUND CENTRE',
       tagline: '',
       address: '',
       phone: '',
