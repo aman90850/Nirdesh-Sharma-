@@ -219,9 +219,9 @@ export const LayoutShell: React.FC<LayoutShellProps> = ({
           <SigmaLogo size={38} className="shrink-0" />
           <div className="min-w-0">
             <div className="font-display text-sm font-bold text-white leading-tight truncate">
-              SIGMA ULTRASOUND
+              Sigma Ultrasound
             </div>
-            <div className="text-[11px] text-slate-300 truncate">CENTRE</div>
+            <div className="text-[11px] text-slate-300 truncate">Centre</div>
           </div>
         </button>
         <button

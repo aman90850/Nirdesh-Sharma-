@@ -77,12 +77,7 @@ async function applySecureCredentials(db: ClinicDatabase): Promise<ClinicDatabas
   const base = secured ?? db.employees ?? [];
   const withUser = ensureDefaultUserAccount(base);
   const employees = withUser ?? secured;
-  let next = employees ? { ...db, employees } : db;
-  // Clinic renamed: replace the old default name on PCs that still show it
-  if (/sigma\s+diagnostic/i.test(next.settings?.centerName || '')) {
-    next = { ...next, settings: { ...next.settings, centerName: 'SIGMA ULTRASOUND CENTRE' } };
-  }
-  return next;
+  return employees ? { ...db, employees } : db;
 }
 
 export async function loadClinicDatabase(): Promise<ClinicDatabase> {

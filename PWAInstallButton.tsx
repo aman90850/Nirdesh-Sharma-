@@ -26,7 +26,7 @@ export const PWAInstallButton: React.FC = () => {
         onClick={handleClick}
         aria-label={isIOS ? 'Install App' : 'Install Desktop App'}
         className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-[#1E2B4D] hover:bg-slate-50 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
-        title="Install Sigma Ultrasound as a desktop app"
+        title="Install Sigma Ultrasound Centre as a standalone Desktop App"
       >
         {isInstallable ? <Download className="w-3.5 h-3.5 text-[#1E2B4D]" /> : <MonitorDown className="w-3.5 h-3.5 text-[#1E2B4D]" />}
         <span className="hidden xl:inline">{isIOS ? 'Install App' : 'Install Desktop App'}</span>
@@ -41,7 +41,7 @@ export const PWAInstallButton: React.FC = () => {
                   Install as Desktop App (PWA)
                 </h3>
                 <p className="mt-1 text-xs text-slate-500">
-                  Run SIGMA ULTRASOUND CENTRE in its own Windows desktop window, offline-ready.
+                  Run Sigma Ultrasound Centre in its own Windows desktop window, offline-ready.
                 </p>
               </div>
               <button
@@ -58,7 +58,7 @@ export const PWAInstallButton: React.FC = () => {
               <ol className="mt-4 space-y-2 text-sm text-slate-700 list-decimal pl-5">
                 <li>Tap the <strong>Share</strong> icon in Safari&apos;s toolbar.</li>
                 <li>Scroll down and tap <strong>Add to Home Screen</strong>.</li>
-                <li>Tap <strong>Add</strong> to launch Sigma Ultrasound in standalone mode.</li>
+                <li>Tap <strong>Add</strong> to launch Sigma Ultrasound Centre in standalone mode.</li>
               </ol>
             ) : (
               <ol className="mt-4 space-y-2.5 text-sm text-slate-700 list-decimal pl-5">
@@ -69,7 +69,7 @@ export const PWAInstallButton: React.FC = () => {
                   Click the <strong>Install App</strong> icon on the right side of the browser address bar (or open Menu → <strong>Apps → Install this site as an app</strong>).
                 </li>
                 <li>
-                  Pin the installed <strong>Sigma Ultrasound</strong> icon to your Windows Taskbar or Desktop—it opens like a native desktop application and supports full local folder auto-sync.
+                  Pin the installed <strong>Sigma Ultrasound Centre</strong> icon to your Windows Taskbar or Desktop—it opens like a native desktop application and supports full local folder auto-sync.
                 </li>
               </ol>
             )}

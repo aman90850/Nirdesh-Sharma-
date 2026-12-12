@@ -15,8 +15,8 @@ export default defineConfig(() => {
         registerType: 'autoUpdate',
         manifest: {
           id: '/',
-          name: 'SIGMA ULTRASOUND CENTRE',
-          short_name: 'Sigma Ultrasound',
+          name: 'Sigma Ultrasound Centre',
+          short_name: 'Sigma Centre',
           description:
             'Offline-ready USG and X-Ray diagnostic center management system with adaptive POS/A4 receipt printing, End-of-Day summaries, and portable folder sync.',
           theme_color: '#1E2B4D',

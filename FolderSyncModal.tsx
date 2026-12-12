@@ -110,7 +110,7 @@ export const FolderSyncModal: React.FC<FolderSyncModalProps> = ({
               1. Link Local Sync Folder (Recommended in Installed Desktop PWA)
             </h3>
             <p className="text-xs text-slate-600 leading-relaxed">
-              Select a folder (e.g., <span className="font-mono">Sigma-Ultrasound-Data</span> on your PC, USB drive, or shared folder). The app automatically writes <span className="font-mono">sigma-usg-db.json</span> on every save. When you copy that folder to another PC and link it there, all records merge automatically.
+              Select a folder (e.g., <span className="font-mono">Sigma-USG-Data</span> on your PC, USB drive, or shared folder). The app automatically writes <span className="font-mono">sigma-usg-db.json</span> on every save. When you copy that folder to another PC and link it there, all records merge automatically.
             </p>
             <div className="flex flex-wrap items-center gap-2 pt-1">
               {hasSavedFolderToResume && !folderConnected && (

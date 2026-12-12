@@ -14,7 +14,7 @@ export const SigmaLogo: React.FC<SigmaLogoProps> = ({ size = 44, className = '' 
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
-      aria-label="SIGMA ULTRASOUND CENTRE emblem"
+      aria-label="Sigma Ultrasound Centre emblem"
     >
       <circle cx="60" cy="60" r="56" fill="#FFFFFF" />
       <circle cx="60" cy="60" r="51" stroke="#16A34A" strokeWidth="5" />
